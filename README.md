@@ -27,10 +27,10 @@ Clone the repo into your Claude Code skills directory:
 
 ```bash
 # macOS / Linux
-git clone https://github.com/<your-user>/claude-skill-remember-fix ~/.claude/skills/remember-fix
+git clone https://github.com/hilzinju/claude-skill-remember-fix ~/.claude/skills/remember-fix
 
 # Windows (PowerShell)
-git clone https://github.com/<your-user>/claude-skill-remember-fix $HOME\.claude\skills\remember-fix
+git clone https://github.com/hilzinju/claude-skill-remember-fix $HOME\.claude\skills\remember-fix
 ```
 
 Restart Claude Code. The skill will appear as `remember-fix` in the available skills list.
